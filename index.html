@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FDNY G-23 Exam Master — Practice. Learn. Pass.</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="disclaimer-bar" role="note">
+    Independent G-23 examination preparation simulator. Not affiliated with or endorsed by FDNY. Questions are independently created from publicly available study materials.
+  </div>
+
+  <header class="topbar no-print">
+    <div class="topbar-inner">
+      <button class="brand-btn" id="nav-home-brand" aria-label="Go to Dashboard">
+        <span class="brand-badge">G-23</span>
+        <span class="brand-text">
+          <strong>FDNY G-23 Exam Master</strong>
+          <small>Practice. Learn. Pass.</small>
+        </span>
+      </button>
+
+      <nav class="top-nav" aria-label="Primary Navigation">
+        <button class="nav-link active" data-view="dashboard">Dashboard</button>
+        <button class="nav-link" data-view="mock">Mock Exam</button>
+        <button class="nav-link" data-view="practice">Instant Practice</button>
+        <button class="nav-link" data-view="mustknow">Must Know</button>
+        <button class="nav-link" data-view="mistakes">Mistakes <span class="badge-pill" id="nav-mistake-count">0</span></button>
+        <button class="nav-link" data-view="topics">Topics</button>
+        <button class="nav-link" data-view="onehour">1-Hour Prep</button>
+        <button class="nav-link" data-view="numerical">Numbers</button>
+        <button class="nav-link" data-view="flashcards">Flashcards</button>
+        <button class="nav-link" data-view="cheatsheet">Cheat Sheet</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button id="theme-toggle" class="icon-btn" title="Toggle Dark/Light Mode" aria-label="Toggle theme">☀️</button>
+        <button id="reset-progress-btn" class="icon-btn danger-ghost" title="Reset All Progress" aria-label="Reset progress">↺</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app-root" class="container" tabindex="-1">
+    <div class="loading-state">Loading G-23 Exam Master...</div>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <div>
+        <strong>G-23 Exam Master</strong> — Independent G-23 examination preparation simulator. Not affiliated with or endorsed by FDNY. Questions are independently created from publicly available study materials.
+      </div>
+      <div class="kbd-legend">
+        Keyboard: <kbd>1</kbd>–<kbd>4</kbd> Answer · <kbd>Enter</kbd> Confirm/Next · <kbd>←</kbd>/<kbd>→</kbd> Prev/Next · <kbd>F</kbd> Flag
+      </div>
+    </div>
+  </footer>
+
+  <!-- Confirmation / Report Modal -->
+  <div id="modal-overlay" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <h3 id="modal-title">Confirm</h3>
+      <div id="modal-body"></div>
+      <div id="modal-actions" class="modal-actions"></div>
+    </div>
+  </div>
+
+  <!-- Local file:// fallback bundle -->
+  <script src="data/bundle.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/analytics.js"></script>
+  <script src="js/practice.js"></script>
+  <script src="js/exam.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,273 @@
+{
+  "title": "FDNY G-23 Final Exam Printable Cheat Sheet",
+  "subtitle": "Last-Minute Study Reference \u2014 Not Intended for Use During the Actual Examination",
+  "examFacts": {
+    "questions": 25,
+    "durationMinutes": 38,
+    "passingScorePercent": 70,
+    "minimumCorrect": 18,
+    "format": "Computer touchscreen multiple-choice at FDNY Headquarters, 9 MetroTech Center, Brooklyn (Flatbush Ave entrance). Study booklet is NOT allowed during exam.",
+    "fees": "$25 application fee (NO CASH accepted); $15 renewal every 3 years."
+  },
+  "sections": [
+    {
+      "id": "definitions",
+      "title": "1. Key Definitions & COF Responsibilities",
+      "items": [
+        {
+          "term": "Personal Supervision",
+          "detail": "COF holder must be personally present on premises while work is performed (REQUIRED at street fairs)."
+        },
+        {
+          "term": "General Supervision",
+          "detail": "COF holder is responsible for duties but need not be present at all times (general permitted storage)."
+        },
+        {
+          "term": "LPG (Liquefied Petroleum Gas)",
+          "detail": "Predominantly propane, propylene, butane, butylenes (plus MAPP-gas). Stored as liquid under pressure; expands 269\u00d7 when vaporized; HEAVIER than air."
+        },
+        {
+          "term": "CNG (Compressed Natural Gas)",
+          "detail": "Mainly methane. Stored as compressed gas (does NOT liquefy); flammable range 5%\u201315% in air; LIGHTER than air."
+        },
+        {
+          "term": "Mercaptan",
+          "detail": "Foul-smelling (rotten-egg) odorant added to naturally odorless LPG and CNG for leak detection. Unodorized CNG is prohibited."
+        },
+        {
+          "term": "Control Valve",
+          "detail": "Hand-operated only; open 2 full revolutions counter-clockwise. Never use a wrench or force past open stop."
+        },
+        {
+          "term": "Pressure Relief Valve",
+          "detail": "Vents excess pressure to prevent explosion. Standard cylinders MUST stay upright so relief valve vents vapor, not liquid. Any leak from relief valve = CALL 911 IMMEDIATELY."
+        },
+        {
+          "term": "Regulator",
+          "detail": "Lowers high tank pressure to safe appliance pressure. Attach BEFORE opening valve. Factory setting must NEVER be adjusted."
+        },
+        {
+          "term": "Excess-Flow Check Valve",
+          "detail": "Integral safety valve on mobile cooking LPG cylinders; shuts off gas if regulator is damaged or valve opened too quickly."
+        },
+        {
+          "term": "COF Core Duties",
+          "detail": "Ensure all fire safety rules are obeyed; keep Permit & COF readily available on premises; inspect equipment regularly (retain logs 5 years; daily pre-use logs at street fairs); NEVER attempt repairs."
+        }
+      ]
+    },
+    {
+      "id": "numbers",
+      "title": "2. Master Numerical Requirements Table",
+      "table": [
+        [
+          "25 Q / 38 min / 70% (18/25)",
+          "Official FDNY G-23 exam length, time limit, and passing score",
+          "p. B"
+        ],
+        [
+          "LPG >= 16.4 oz | CNG > 8.7 SCF",
+          "COF required to connect/disconnect containers",
+          "p. 2"
+        ],
+        [
+          "> 400 SCF (~47 lbs LPG)",
+          "FDNY Permit required (Storage/Use/Transport). Table: 54\u00d714.1oz, 46\u00d716.4oz, 3\u00d720lb, 2\u00d733.5lb, 2\u00d740lb, 1\u00d7100lb",
+          "p. 2, 14"
+        ],
+        [
+          "12 mo / 1 day\u201312 mo / 30 days",
+          "Permanent site-specific / Temporary site-specific / Citywide permit (remove daily)",
+          "pp. 3\u20134"
+        ],
+        [
+          "125\u00b0F",
+          "Maximum allowed temperature for any LPG container",
+          "p. 9, 15"
+        ],
+        [
+          "269\u00d7",
+          "Volume expansion of liquid LPG when vaporized",
+          "p. 14"
+        ],
+        [
+          "5% \u2013 15%",
+          "Methane (CNG) flammable/explosive range in air (LEL\u2013UEL)",
+          "p. 23"
+        ],
+        [
+          "-44\u00b0F / +32\u00b0F",
+          "Vaporization temps: Propane (-44\u00b0F) vs. Butane (+32\u00b0F); consult mfr below 32\u00b0F",
+          "p. 15"
+        ],
+        [
+          "100 lbs / 381 SCF",
+          "General max single standard LPG container / max single CNG container",
+          "p. 15, 23"
+        ],
+        [
+          "5 years / 5 years",
+          "DOT LPG cylinder retest interval / Regular inspection record retention",
+          "p. 15, 21"
+        ],
+        [
+          "20 feet",
+          "Do NOT direct blower/radiant heating units toward LPG cylinder within 20 ft",
+          "p. 15"
+        ],
+        [
+          "6 ft & 250 psi",
+          "Street-fair nonmetallic LPG hose max length & min working pressure",
+          "p. 45"
+        ],
+        [
+          "30 ft & 250 psi | 6 ft & 350 psi",
+          "General permitted outdoor nonmetallic LPG hose | Permitted indoor nonmetallic LPG hose",
+          "p. 19"
+        ],
+        [
+          "2 cylinders (<=20 lb / <=170 SCF)",
+          "Mobile food unit max (2 LPG OR 2 CNG); non-motorized max 20 lb LPG or 170 SCF CNG",
+          "p. 43"
+        ],
+        [
+          "2 ft / 5 ft / 10 ft / 20 ft",
+          "Mobile food unit clearances: Combustibles & ord. bldg (2) | Other unit/gas/subway vent/below-grade opening (5) | Subway entrance/wood-frame/mult. dwelling/school/flam. liq. vent (10) | Bldg entrance (20)",
+          "p. 43"
+        ],
+        [
+          "50 feet (Unattended Motor Vehicle)",
+          "Motor-vehicle food unit NEVER unattended in public or within 50 ft of multiple dwelling/school/hospital/church/assembly/subway",
+          "p. 43"
+        ],
+        [
+          "2 cyl \u00d7 20 lb | 5 ft | 50 ft | 2 ft",
+          "Street Fair: max 2\u00d720 lb per device | 5 ft between connected cyls | 50 ft from mult. dwelling/school/hospital/church/assembly/ALL subway openings | 2 ft from combustibles",
+          "pp. 44\u201345"
+        ],
+        [
+          "2-B:C / 20-B:C / 10-B:C",
+          "Extinguishers: Non-motorized mobile cart (2-B:C) | Motor-vehicle food truck (20-B:C) | Street fair & general LPG/CNG (10-B:C)",
+          "pp. 25, 45\u201346"
+        ],
+        [
+          "Top <= 5 ft | Bottom >= 4 in | <= 30 ft",
+          "Extinguisher mounting height (never on floor!) and max travel distance",
+          "pp. 25\u201326, 46"
+        ],
+        [
+          "16 in (or 16\"\u00d71/8\" steel baffle) | 475\u00b0F",
+          "Deep fryer open-flame clearance / baffle alternative | Independent high-limit cutoff (1 in below surface)",
+          "p. 45"
+        ],
+        [
+          "1.5 gal Class K per 1\u20134 fryers",
+          "Qualifying fryers <=80 lb oil & <=6 sq ft; +1 Class K per additional group of up to 4; oversized = mfr specs",
+          "p. 46"
+        ]
+      ]
+    },
+    {
+      "id": "emergency",
+      "title": "3. Emergency Procedures & Leak Response",
+      "items": [
+        {
+          "term": "Leak Check",
+          "detail": "Tighten connections -> Open valve -> Brush/spray SOAP AND WATER -> Check for bubbles. NEVER use a match or open flame. If bubbles appear: disconnect, clean, retighten, retest; if persistent, take out of service."
+        },
+        {
+          "term": "Gas Escaping Relief Valve",
+          "detail": "CALL 911 IMMEDIATELY. Never plug or wrench a relief valve."
+        },
+        {
+          "term": "Ice on Appliance/Connectors",
+          "detail": "Indicates liquid gas withdrawal (defect). Shut off main valve, take out of service, return to supplier immediately."
+        },
+        {
+          "term": "Ice on Cylinder or Control Valve",
+          "detail": "CALL 911 IMMEDIATELY."
+        },
+        {
+          "term": "Burning Gas Leak",
+          "detail": "NEVER extinguish flame before shutting off gas supply (unburned gas can explode!). Use Emergency Shut Off valve & call 911. If shutoff is unsafe on a cylinder, let flame burn out, call 911, and prevent spread."
+        },
+        {
+          "term": "Fire Extinguisher Use",
+          "detail": "Only for small, controllable fires (ALWAYS call 911 for ANY fire). Approach UPWIND. Use P.A.S.S. Aim at BASE where flame begins. Replace discharged extinguisher before resuming work."
+        },
+        {
+          "term": "Cooking Oil Fire",
+          "detail": "NEVER pour water on hot oil (violent boilover!). Use Class K wet chemical extinguisher if safe and call 911."
+        }
+      ]
+    },
+    {
+      "id": "prohibitions",
+      "title": "4. Strictly Prohibited Activities",
+      "items": [
+        {
+          "term": "CNG at Street Fairs",
+          "detail": "CNG is strictly PROHIBITED at street fairs, bazaars, carnivals, and outdoor public gatherings."
+        },
+        {
+          "term": "One Operator, Two Devices",
+          "detail": "At street fairs, ONE person cannot operate more than ONE LPG device."
+        },
+        {
+          "term": "Refilling / Transferring Gas",
+          "detail": "Illegal in NYC to refill containers or transfer LPG/CNG between cylinders."
+        },
+        {
+          "term": "Below-Grade & Rooftop Storage",
+          "detail": "No LPG/CNG in basements, cellars, or pits. No storing cylinders on building roofs."
+        },
+        {
+          "term": "Interchanging LPG & CNG Gear",
+          "detail": "Prohibited to use LPG in equipment previously used for natural gas/CNG (or vice versa)."
+        },
+        {
+          "term": "Rubber Slip Connectors",
+          "detail": "Strictly prohibited on LPG containers. No nonmetallic permanent cylinder interconnections."
+        },
+        {
+          "term": "DIY Repairs",
+          "detail": "COF holders must NEVER repair defective gas equipment\u2014take out of service for manufacturer/authorized repair."
+        },
+        {
+          "term": "Unsafe Handling",
+          "detail": "Never roll on side/rim, drop, throw, lift by valve, stack, store on shelves, or place fire extinguishers on the floor."
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "5. Top Easily Confused Regulations (Exam Traps!)",
+      "items": [
+        {
+          "term": "Subway Vent Distance: 5 ft vs. 50 ft",
+          "detail": "Mobile Food Unit = 5 ft from subway vent (10 ft from entrance/exit). Street Fair = 50 ft from ALL subway vents, entrances, exits, and openings!"
+        },
+        {
+          "term": "Nonmetallic Hose Length: 6 ft vs. 30 ft",
+          "detail": "Street Fair LPG = max 6 ft (250 psi). General outdoor permitted apps = max 30 ft (250 psi). Indoor permitted = max 6 ft (350 psi)."
+        },
+        {
+          "term": "Extinguisher Ratings: 2-B:C vs. 10-B:C vs. 20-B:C",
+          "detail": "Pushcart/stand = 2-B:C | Street fair concession = 10-B:C | Motor-vehicle food truck = 20-B:C."
+        },
+        {
+          "term": "Ice Buildup: Return vs. 911",
+          "detail": "Ice on appliance/connectors = shut off & return to supplier. Ice on cylinder/control valve = CALL 911 IMMEDIATELY."
+        },
+        {
+          "term": "COF Threshold vs. Permit Threshold",
+          "detail": "COF connection threshold: LPG >= 16.4 oz / CNG > 8.7 SCF. Permit threshold: > 400 SCF (~47 lbs LPG = three 20-lb tanks)."
+        },
+        {
+          "term": "CNG Allowed vs. Prohibited",
+          "detail": "CNG IS allowed on mobile food units (<=2 cyls, <=170 SCF non-motorized), but PROHIBITED at street fairs!"
+        }
+      ]
+    }
+  ]
+}

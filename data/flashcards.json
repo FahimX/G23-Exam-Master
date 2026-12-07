@@ -1,0 +1,482 @@
+[
+  {
+    "id": "FC-01",
+    "topic": "Exam Rules, COF Responsibilities & Definitions",
+    "difficulty": "Easy",
+    "front": "FDNY G-23 Official Exam Format (Questions, Time, Passing Score)",
+    "back": "25 multiple-choice questions | 38 minutes | 70% to pass (at least 18/25 correct). Touchscreen computer at 9 MetroTech Center, Brooklyn.",
+    "source": "FDNY G-23 Booklet, p. B"
+  },
+  {
+    "id": "FC-02",
+    "topic": "Exam Rules, COF Responsibilities & Definitions",
+    "difficulty": "Easy",
+    "front": "Personal Supervision vs. General Supervision",
+    "back": "Personal Supervision = COF holder must be personally present on premises while work is done (required at street fairs). General Supervision = COF holder is responsible but need not be present at all times.",
+    "source": "FDNY G-23 Booklet, pp. 6\u20137, 44"
+  },
+  {
+    "id": "FC-03",
+    "topic": "Exam Rules, COF Responsibilities & Definitions",
+    "difficulty": "Medium",
+    "front": "Where must FDNY Permits and Certificates of Fitness be kept?",
+    "back": "Readily available on the premises for inspection by FDNY representatives.",
+    "source": "FDNY G-23 Booklet, pp. 4\u20135"
+  },
+  {
+    "id": "FC-04",
+    "topic": "Exam Rules, COF Responsibilities & Definitions",
+    "difficulty": "Medium",
+    "front": "Supplier/Distributor Connecting Cylinders: What must be posted?",
+    "back": "A conspicuous card/tag showing: (1) Supplier name & address, (2) COF holder name, (3) COF number, and (4) COF expiration date.",
+    "source": "FDNY G-23 Booklet, p. 2"
+  },
+  {
+    "id": "FC-05",
+    "topic": "Permits, Thresholds & Supervision",
+    "difficulty": "Easy",
+    "front": "COF Threshold for Connecting/Disconnecting LPG vs. CNG",
+    "back": "LPG: Equal to or greater than 16.4 oz. CNG: Greater than 8.7 SCF.",
+    "source": "FDNY G-23 Booklet, p. 2"
+  },
+  {
+    "id": "FC-06",
+    "topic": "Permits, Thresholds & Supervision",
+    "difficulty": "Easy",
+    "front": "FDNY Permit Threshold for LPG/CNG",
+    "back": "More than 400 SCF (approx. 47 lbs of LPG). Trigger counts: 54\u00d714.1oz, 46\u00d716.4oz, 3\u00d720lb, 2\u00d733.5lb, 2\u00d740lb, 1\u00d7100lb.",
+    "source": "FDNY G-23 Booklet, p. 2"
+  },
+  {
+    "id": "FC-07",
+    "topic": "Permits, Thresholds & Supervision",
+    "difficulty": "Medium",
+    "front": "Three Types of FDNY Permits & Validity Periods",
+    "back": "Permanent site-specific: 12 months. Temporary site-specific: 1 day to 12 months (e.g., 1-day street fair). Citywide: up to 30 days (containers removed at end of each workday).",
+    "source": "FDNY G-23 Booklet, pp. 3\u20134"
+  },
+  {
+    "id": "FC-08",
+    "topic": "Permits, Thresholds & Supervision",
+    "difficulty": "Easy",
+    "front": "Are FDNY permits transferable to a new owner?",
+    "back": "NO. Any change in occupancy, operation, tenancy, or ownership requires a new permit.",
+    "source": "FDNY G-23 Booklet, p. 4"
+  },
+  {
+    "id": "FC-09",
+    "topic": "Permits, Thresholds & Supervision",
+    "difficulty": "Medium",
+    "front": "Stationary LPG/CNG Permit where Utility Piped Natural Gas is Available",
+    "back": "PROHIBITED. FDNY will not issue a stationary permit where piped natural gas from a public utility is available (unless authorized by Commissioner).",
+    "source": "FDNY G-23 Booklet, pp. 3, 10"
+  },
+  {
+    "id": "FC-10",
+    "topic": "Permits, Thresholds & Supervision",
+    "difficulty": "Medium",
+    "front": "Who can modify or waive street-fair LPG safeguards?",
+    "back": "ONLY the Fire Commissioner (evaluated on an individual application basis).",
+    "source": "FDNY G-23 Booklet, p. 45"
+  },
+  {
+    "id": "FC-11",
+    "topic": "LPG & CNG Properties and Hazards",
+    "difficulty": "Easy",
+    "front": "LPG vs. CNG: Density Relative to Air",
+    "back": "LPG = HEAVIER than air (settles low, spreads horizontally into pits/basements). CNG (methane) = LIGHTER than air (rises, but explodes if confined).",
+    "source": "FDNY G-23 Booklet, pp. 14, 23"
+  },
+  {
+    "id": "FC-12",
+    "topic": "LPG & CNG Properties and Hazards",
+    "difficulty": "Easy",
+    "front": "Why is Mercaptan added to LPG and CNG?",
+    "back": "Both gases are naturally colorless and odorless. Mercaptan creates a rotten-egg smell so leaks can be easily detected. Unodorized CNG is prohibited.",
+    "source": "FDNY G-23 Booklet, pp. 14, 23"
+  },
+  {
+    "id": "FC-13",
+    "topic": "LPG & CNG Properties and Hazards",
+    "difficulty": "Medium",
+    "front": "Liquid LPG Expansion Ratio When Vaporized",
+    "back": "Expands 269 times its original volume! That is why a liquid LPG leak can cause an explosion even outdoors.",
+    "source": "FDNY G-23 Booklet, p. 14"
+  },
+  {
+    "id": "FC-14",
+    "topic": "LPG & CNG Properties and Hazards",
+    "difficulty": "Medium",
+    "front": "Methane (CNG) Flammable / Explosive Range in Air",
+    "back": "Lower Explosive Limit (LEL): 5% | Upper Explosive Limit (UEL): 15%.",
+    "source": "FDNY G-23 Booklet, p. 23"
+  },
+  {
+    "id": "FC-15",
+    "topic": "LPG & CNG Properties and Hazards",
+    "difficulty": "Easy",
+    "front": "Maximum Allowed Temperature for an LPG Container",
+    "back": "Never exceed 125\u00b0F. High heat dangerously increases internal pressure.",
+    "source": "FDNY G-23 Booklet, pp. 9, 14\u201315"
+  },
+  {
+    "id": "FC-16",
+    "topic": "LPG & CNG Properties and Hazards",
+    "difficulty": "Hard",
+    "front": "Vaporization Temperatures: Propane vs. Butane",
+    "back": "Propane: -44\u00b0F | Butane: +32\u00b0F. Below 32\u00b0F, consult the manufacturer for the boiling point of your LPG mixture.",
+    "source": "FDNY G-23 Booklet, p. 15"
+  },
+  {
+    "id": "FC-17",
+    "topic": "LPG & CNG Properties and Hazards",
+    "difficulty": "Medium",
+    "front": "Max Capacity: General Standard Portable LPG vs. General Single CNG",
+    "back": "Standard portable LPG max: 100 lbs. Single CNG max: 381 SCF. (Note: Street fairs & pushcarts have stricter limits!)",
+    "source": "FDNY G-23 Booklet, pp. 15, 23"
+  },
+  {
+    "id": "FC-18",
+    "topic": "LPG & CNG Properties and Hazards",
+    "difficulty": "Easy",
+    "front": "Health Hazard of LPG and CNG (Are they toxic?)",
+    "back": "Non-toxic in trace amounts, but both are simple asphyxiants that displace oxygen and can cause suffocation.",
+    "source": "FDNY G-23 Booklet, pp. 14, 23"
+  },
+  {
+    "id": "FC-19",
+    "topic": "Cylinder Types, Markings, Storage & Inspection",
+    "difficulty": "Easy",
+    "front": "DOT Cylinder Requalification Interval & Inspection Record Retention",
+    "back": "DOT testing by approved vendor: every 5 years. Documented regular inspection records: retain for 5 years.",
+    "source": "FDNY G-23 Booklet, pp. 15, 21"
+  },
+  {
+    "id": "FC-20",
+    "topic": "Cylinder Types, Markings, Storage & Inspection",
+    "difficulty": "Easy",
+    "front": "Standard-Type vs. Universal-Type LPG Cylinder",
+    "back": "Standard: MUST remain upright so relief valve vents vapor (not liquid). Universal (forklift): has a special relief valve allowing upright OR horizontal use.",
+    "source": "FDNY G-23 Booklet, p. 16"
+  },
+  {
+    "id": "FC-21",
+    "topic": "Cylinder Types, Markings, Storage & Inspection",
+    "difficulty": "Easy",
+    "front": "How to Identify Cylinder Contents",
+    "back": "Stenciled, stamped, or labeled near the neck. NEVER rely solely on paint color; never use unmarked or conflictingly labeled cylinders.",
+    "source": "FDNY G-23 Booklet, p. 8"
+  },
+  {
+    "id": "FC-22",
+    "topic": "Cylinder Types, Markings, Storage & Inspection",
+    "difficulty": "Easy",
+    "front": "Empty Cylinder Rules",
+    "back": "Handle as full! Mark 'empty', close valve/regulator tap, store separately from full cylinders, and arrange prompt vendor removal. Never refill in NYC.",
+    "source": "FDNY G-23 Booklet, p. 8"
+  },
+  {
+    "id": "FC-23",
+    "topic": "Cylinder Types, Markings, Storage & Inspection",
+    "difficulty": "Medium",
+    "front": "Blower-Type / Radiant Heating Units Distance from LPG Cylinders",
+    "back": "Must NOT be directed toward any LPG container within 20 feet. Use a protective partition to shield from hot blown air.",
+    "source": "FDNY G-23 Booklet, p. 15"
+  },
+  {
+    "id": "FC-24",
+    "topic": "Cylinder Types, Markings, Storage & Inspection",
+    "difficulty": "Medium",
+    "front": "Cylinder Markings: WC and TW",
+    "back": "WC = Water Capacity (in lbs). TW = Tare Weight (empty cylinder weight with valve and surface finish, in lbs). Also DOT ID, serial #, and test dates.",
+    "source": "FDNY G-23 Booklet, p. 16"
+  },
+  {
+    "id": "FC-25",
+    "topic": "Cylinder Types, Markings, Storage & Inspection",
+    "difficulty": "Medium",
+    "front": "6-Point Visual Check for Compressed Gas Cylinders",
+    "back": "(1) No extreme dents/gouges/corrosion, (2) Cap/collar & foot ring intact, (3) Painted/coated, (4) Relief valve undamaged/unobstructed, (5) No leaks, (6) Firm foundation, NOT touching soil.",
+    "source": "FDNY G-23 Booklet, pp. 9, 21"
+  },
+  {
+    "id": "FC-26",
+    "topic": "Cylinder Handling, Movement & Transportation",
+    "difficulty": "Easy",
+    "front": "Golden Rule Before Moving Any Portable Cylinder",
+    "back": "Valve CLOSED tightly + protective cap/transportation plug in place + secured upright & individually restrained on an approved hand truck.",
+    "source": "FDNY G-23 Booklet, pp. 13, 23"
+  },
+  {
+    "id": "FC-27",
+    "topic": "Cylinder Handling, Movement & Transportation",
+    "difficulty": "Medium",
+    "front": "Floor-to-Floor Movement of LPG Cylinders (>20 lb vs. <=20 lb)",
+    "back": ">20 lbs: Freight, construction, or approved passenger elevator occupied ONLY by movers. <=20 lbs: Same OR an UNOCCUPIED stairwell.",
+    "source": "FDNY G-23 Booklet, p. 23"
+  },
+  {
+    "id": "FC-28",
+    "topic": "Cylinder Handling, Movement & Transportation",
+    "difficulty": "Easy",
+    "front": "FDNY Vehicle Transportation Permit Threshold",
+    "back": "Required for each vehicle transporting more than 400 SCF (~47 lbs LPG). Deliver only to sites displaying a permit or Letter of Authorization.",
+    "source": "FDNY G-23 Booklet, pp. 14, 23"
+  },
+  {
+    "id": "FC-29",
+    "topic": "Cylinder Handling, Movement & Transportation",
+    "difficulty": "Medium",
+    "front": "What is required on 20-lb LPG containers during transport?",
+    "back": "Gas-tight transportation plugs on the outlet valve connection, closed valves, upright position, and 'Transportation' + 'Flammable' + gas name markings.",
+    "source": "FDNY G-23 Booklet, pp. 22\u201323"
+  },
+  {
+    "id": "FC-30",
+    "topic": "Valves, Regulators, Hoses & Connections",
+    "difficulty": "Easy",
+    "front": "How to Open an LPG Control Valve",
+    "back": "By HAND only, turning 2 full revolutions counter-clockwise. Never use a wrench and never force past the fully open stop.",
+    "source": "FDNY G-23 Booklet, p. 17"
+  },
+  {
+    "id": "FC-31",
+    "topic": "Valves, Regulators, Hoses & Connections",
+    "difficulty": "Easy",
+    "front": "Regulator Rules (3 Must-Knows)",
+    "back": "(1) Attach BEFORE opening cylinder valve. (2) Factory-set discharge rate must NEVER be adjusted. (3) Keep connections free of dirt, dust, oil, and grease.",
+    "source": "FDNY G-23 Booklet, pp. 12, 18"
+  },
+  {
+    "id": "FC-32",
+    "topic": "Valves, Regulators, Hoses & Connections",
+    "difficulty": "Medium",
+    "front": "POL Left-Handed Threads: Which way to tighten?",
+    "back": "Tighten COUNTER-CLOCKWISE (left-handed threads).",
+    "source": "FDNY G-23 Booklet, p. 19"
+  },
+  {
+    "id": "FC-33",
+    "topic": "Valves, Regulators, Hoses & Connections",
+    "difficulty": "Easy",
+    "front": "Rubber Slip-On Connections on LPG Containers",
+    "back": "STRICTLY PROHIBITED! Always use approved threaded POL or couple-safe quick-release connections.",
+    "source": "FDNY G-23 Booklet, pp. 19\u201320"
+  },
+  {
+    "id": "FC-34",
+    "topic": "Valves, Regulators, Hoses & Connections",
+    "difficulty": "Medium",
+    "front": "Excess-Flow Check Valve: What does it do?",
+    "back": "Required integral safety valve on mobile cooking LPG cylinders. Shuts off gas if the regulator is physically damaged (e.g., tank falls) or if the control valve is opened too quickly.",
+    "source": "FDNY G-23 Booklet, p. 20"
+  },
+  {
+    "id": "FC-35",
+    "topic": "Valves, Regulators, Hoses & Connections",
+    "difficulty": "Hard",
+    "front": "Nonmetallic LPG Hose Limits: Street Fair vs. General Outdoor vs. Indoor",
+    "back": "Street Fair: max 6 ft, min 250 psi. General Permitted Outdoor: max 30 ft, min 250 psi. Permitted Indoor: max 6 ft, min 350 psi. (CNG hose = RED.)",
+    "source": "FDNY G-23 Booklet, pp. 19, 24, 45"
+  },
+  {
+    "id": "FC-36",
+    "topic": "Prohibited Activities & Exceptions",
+    "difficulty": "Easy",
+    "front": "Can you use LPG in equipment previously used for CNG (or vice versa)?",
+    "back": "NO\u2014prohibited in NYC unless authorized by the Fire Commissioner on an emergency basis.",
+    "source": "FDNY G-23 Booklet, p. 8"
+  },
+  {
+    "id": "FC-37",
+    "topic": "Prohibited Activities & Exceptions",
+    "difficulty": "Easy",
+    "front": "Below-Grade & Rooftop Prohibitions",
+    "back": "NEVER store, handle, or use LPG/CNG in basements, cellars, or pits. NEVER store LPG/CNG containers on any building roof.",
+    "source": "FDNY G-23 Booklet, pp. 8, 10"
+  },
+  {
+    "id": "FC-38",
+    "topic": "Leak Detection, Ice Buildup & Emergency Response",
+    "difficulty": "Easy",
+    "front": "Proper Leak Test Method & Never-Do Rule",
+    "back": "Tighten connections -> open valve -> brush/spray SOAP AND WATER -> check for bubbles. NEVER check for leaks with a match or open flame!",
+    "source": "FDNY G-23 Booklet, p. 24"
+  },
+  {
+    "id": "FC-39",
+    "topic": "Leak Detection, Ice Buildup & Emergency Response",
+    "difficulty": "Easy",
+    "front": "Who may repair defective LPG/CNG equipment?",
+    "back": "Manufacturer / authorized service personnel ONLY. The COF holder must NOT attempt repairs\u2014take defective gear out of service.",
+    "source": "FDNY G-23 Booklet, p. 24"
+  },
+  {
+    "id": "FC-40",
+    "topic": "Leak Detection, Ice Buildup & Emergency Response",
+    "difficulty": "High",
+    "front": "Ice Buildup: Appliance/Connectors vs. Cylinder/Control Valve",
+    "back": "Ice = liquid gas escaping (dangerous defect). On appliance/connectors: shut off main valve, take out of service, return to supplier. On GAS CONTAINER OR CONTROL VALVE: CALL 911 IMMEDIATELY.",
+    "source": "FDNY G-23 Booklet, p. 25"
+  },
+  {
+    "id": "FC-41",
+    "topic": "Leak Detection, Ice Buildup & Emergency Response",
+    "difficulty": "Easy",
+    "front": "Gas Escaping from Pressure Relief Valve: Action?",
+    "back": "CALL 911 IMMEDIATELY.",
+    "source": "FDNY G-23 Booklet, p. 18"
+  },
+  {
+    "id": "FC-42",
+    "topic": "Leak Detection, Ice Buildup & Emergency Response",
+    "difficulty": "Medium",
+    "front": "Burning Gas Leak Rule (Crucial!)",
+    "back": "NEVER extinguish a gas flame before shutting off the gas supply (unburned gas can explode!). Shut off via Emergency Shut Off valve & call 911. If shutoff is impossible on a cylinder, let it burn out, call 911, and prevent fire spread.",
+    "source": "FDNY G-23 Booklet, pp. 26\u201327"
+  },
+  {
+    "id": "FC-43",
+    "topic": "Leak Detection, Ice Buildup & Emergency Response",
+    "difficulty": "Easy",
+    "front": "Approaching & Aiming a Fire Extinguisher",
+    "back": "Approach from UPWIND (wind at your back). Aim dry chemical at the BASE / point where the flame begins (never at the center of the flame). Call 911 for ANY fire.",
+    "source": "FDNY G-23 Booklet, pp. 25\u201327"
+  },
+  {
+    "id": "FC-44",
+    "topic": "Portable Fire Extinguishers, Ratings, Tags & Inspections",
+    "difficulty": "Easy",
+    "front": "P.A.S.S. Acronym",
+    "back": "Pull the safety pin | Aim at the base of the fire | Squeeze the handles | Sweep side to side.",
+    "source": "FDNY G-23 Booklet, pp. 25\u201326"
+  },
+  {
+    "id": "FC-45",
+    "topic": "Portable Fire Extinguishers, Ratings, Tags & Inspections",
+    "difficulty": "Easy",
+    "front": "5 Fire Classes (A, B, C, D, K)",
+    "back": "A = Ordinary combustibles (wood/paper) | B = Flammable liquids & gases | C = Live electrical (no water/foam!) | D = Combustible metals | K = Commercial cooking oils/fats (wet chemical).",
+    "source": "FDNY G-23 Booklet, pp. 27\u201328"
+  },
+  {
+    "id": "FC-46",
+    "topic": "Portable Fire Extinguishers, Ratings, Tags & Inspections",
+    "difficulty": "Easy",
+    "front": "Extinguisher Mounting Heights & Max Travel Distance",
+    "back": "Top <= 5 ft above floor | Bottom >= 4 in above floor (NEVER on the floor!). Max travel distance = 30 ft.",
+    "source": "FDNY G-23 Booklet, pp. 25\u201326, 46"
+  },
+  {
+    "id": "FC-47",
+    "topic": "Portable Fire Extinguishers, Ratings, Tags & Inspections",
+    "difficulty": "High",
+    "front": "Extinguisher Ratings by G-23 Setting",
+    "back": "General LPG/CNG: 10-B:C | Street Fair Concession: 10-B:C | Non-Motorized Mobile Food Cart: 2-B:C (away from heat) | Motor-Vehicle Food Truck: 20-B:C.",
+    "source": "FDNY G-23 Booklet, pp. 25, 45\u201346"
+  },
+  {
+    "id": "FC-48",
+    "topic": "Portable Fire Extinguishers, Ratings, Tags & Inspections",
+    "difficulty": "Medium",
+    "front": "Monthly Quick Check vs. Annual PFE Inspection",
+    "back": "Monthly Quick Check (owner-selected person): fully charged, designated place, untampered, undamaged; log date + initials on tag back or approved electronic record. Annual: W-96 COF holder from FDNY-approved company replaces tag.",
+    "source": "FDNY G-23 Booklet, pp. 30\u201331"
+  },
+  {
+    "id": "FC-49",
+    "topic": "Portable Fire Extinguishers, Ratings, Tags & Inspections",
+    "difficulty": "Medium",
+    "front": "How to Verify Authentic FDNY PFE Tag & Outdoor Tag Features",
+    "back": "Verify: (1) 3 in \u00d7 1/4 in color-shifting silver hologram + (2) QR code to FDNY approved list. Report fakes to Tags.Decal@fdny.nyc.gov. Outdoor tag: tear-resistant, 'D' in back series # and/or 'O' on front top.",
+    "source": "FDNY G-23 Booklet, pp. 29\u201330"
+  },
+  {
+    "id": "FC-50",
+    "topic": "Mobile Food Units (Pushcarts, Stands & Vehicles)",
+    "difficulty": "Easy",
+    "front": "Mobile Food Unit Cylinder Limits",
+    "back": "Max 2 LPG containers OR 2 CNG containers. Non-motorized (pushcart/stand): LPG max 20 lbs each; CNG max 170 SCF each. Close valves when not in use.",
+    "source": "FDNY G-23 Booklet, p. 43"
+  },
+  {
+    "id": "FC-51",
+    "topic": "Mobile Food Units (Pushcarts, Stands & Vehicles)",
+    "difficulty": "High",
+    "front": "Mobile Food Unit Clearances: 2 ft / 5 ft / 10 ft / 20 ft",
+    "back": "2 ft: Combustibles, ordinary building. 5 ft: Flammable gas/other mobile unit, subway vent, below-grade building opening. 10 ft: Subway entrance/exit, flammable liquid vent/fill, wood-frame, multiple dwelling, school/hospital/church/assembly. 20 ft: Building entrance.",
+    "source": "FDNY G-23 Booklet, p. 43"
+  },
+  {
+    "id": "FC-52",
+    "topic": "Mobile Food Units (Pushcarts, Stands & Vehicles)",
+    "difficulty": "High",
+    "front": "Unattended Motor-Vehicle Mobile Food Unit Rule",
+    "back": "NEVER left unattended in a public area, NOR within 50 ft of property line of multiple dwelling, school, hospital, church, public assembly, or any subway entrance/exit/vent/opening.",
+    "source": "FDNY G-23 Booklet, p. 43"
+  },
+  {
+    "id": "FC-53",
+    "topic": "Street Fairs & Outdoor Public Gatherings",
+    "difficulty": "High",
+    "front": "The 7 Must-Know Street-Fair Rules",
+    "back": "(1) CNG PROHIBITED. (2) Personal COF supervision. (3) Max 2 LPG cylinders/device, each <=20 lb. (4) 5 ft between connected cylinders. (5) 50 ft from multiple dwelling/school/hospital/church/assembly & ALL subway openings. (6) 1 person = 1 device. (7) Daily pre-use inspection + records.",
+    "source": "FDNY G-23 Booklet, pp. 44\u201345"
+  },
+  {
+    "id": "FC-54",
+    "topic": "Street Fairs & Outdoor Public Gatherings",
+    "difficulty": "Easy",
+    "front": "Street Fair: Combustibles & Waste Rules",
+    "back": "LPG containers >= 2 ft from combustibles. Garbage/waste in covered, ignition-resistant containers; never overflow; empty regularly.",
+    "source": "FDNY G-23 Booklet, p. 45"
+  },
+  {
+    "id": "FC-55",
+    "topic": "Street Fairs & Outdoor Public Gatherings",
+    "difficulty": "Medium",
+    "front": "Street Fair: Nonmetallic LPG Hose Limits",
+    "back": "Maximum 6 feet long; minimum 250 psi working pressure. (Do NOT confuse with general outdoor 30 ft!)",
+    "source": "FDNY G-23 Booklet, p. 45"
+  },
+  {
+    "id": "FC-56",
+    "topic": "Deep-Fat Fryers, Commercial Cooking & Class K",
+    "difficulty": "Easy",
+    "front": "Deep-Fat Fryer Open-Flame Clearance & Steel Baffle Alternative",
+    "back": "At least 16 inches from adjacent open-flame equipment, OR a permanently attached 16-in high \u00d7 1/8-in thick steel baffle extending full depth of the longer appliance.",
+    "source": "FDNY G-23 Booklet, p. 45"
+  },
+  {
+    "id": "FC-57",
+    "topic": "Deep-Fat Fryers, Commercial Cooking & Class K",
+    "difficulty": "Easy",
+    "front": "Deep-Fat Fryer High-Limit Control Temperature",
+    "back": "Independent high-limit cutoff shuts off fuel/electric at NO MORE THAN 475\u00b0F, measured 1 inch below liquid surface. (Normal frying: 325\u00b0F\u2013375\u00b0F.)",
+    "source": "FDNY G-23 Booklet, p. 45"
+  },
+  {
+    "id": "FC-58",
+    "topic": "Deep-Fat Fryers, Commercial Cooking & Class K",
+    "difficulty": "Easy",
+    "front": "Why NEVER Put Water on a Cooking Oil Fire?",
+    "back": "Water sinks under hot oil, flashes to steam, and causes a violent boilover that spreads burning oil.",
+    "source": "FDNY G-23 Booklet, p. 46"
+  },
+  {
+    "id": "FC-59",
+    "topic": "Deep-Fat Fryers, Commercial Cooking & Class K",
+    "difficulty": "Medium",
+    "front": "Class K Extinguisher Quantities for Deep-Fat Fryers",
+    "back": "1\u20134 fryers (each <=80 lb oil & <=6 sq ft): One min 1.5-gal Class K. Each additional group of up to 4: +1 Class K (min 1.5 gal). Larger than 80 lb or 6 sq ft: follow manufacturer recommendations.",
+    "source": "FDNY G-23 Booklet, p. 46"
+  },
+  {
+    "id": "FC-60",
+    "topic": "Deep-Fat Fryers, Commercial Cooking & Class K",
+    "difficulty": "Medium",
+    "front": "Commercial Establishment Indoor Portable Limits & Installation",
+    "back": "Max 16.4 oz LPG or 8.7 SCF CNG unless stationary. Must be installed by a licensed plumber; flexible metallic hose/tubing max 6 feet.",
+    "source": "FDNY G-23 Booklet, p. 44"
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "disclaimer": "Independent G-23 examination preparation simulator. Not affiliated with or endorsed by FDNY. Questions are independently created from publicly available study materials.",
+  "officialExamFormat": {
+    "verified": true,
+    "examCode": "G-23",
+    "examTitle": "Use of LPG/CNG at Outdoor Events and Mobile Cooking",
+    "questionCount": 25,
+    "timeLimitMinutes": 38,
+    "passingScorePercent": 70,
+    "minimumCorrect": 18,
+    "delivery": "Touchscreen computer monitor at FDNY Headquarters, 9 MetroTech Center, Brooklyn, NY (Flatbush Ave entrance)",
+    "applicationFee": "$25 (No cash accepted)",
+    "renewalFee": "$15 every 3 years"
+  },
+  "primarySources": [
+    {
+      "name": "FDNY G-23 Study Material (G-23.pdf, Revised 01/2022)",
+      "scopeUsed": "Pages A\u2013C (Exam Information), pp. 1\u201331 (General LPG/CNG, Permits, Definitions, Safety, Valves, Leaks, Fire Extinguishers & Inspections), and pp. 43\u201346 (Part 3: Mobile Cooking, Commercial Establishments, Street Fairs, Deep-Fat Fryers, Fire Suppression).",
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-g23-noe-study-materials.pdf"
+    },
+    {
+      "name": "G-23 Complete Printable Exam Preparation Guide (G-23_Guide.pdf)",
+      "scopeUsed": "Cross-checked topic summaries, numerical tables, and continuation pages 31 and 46.",
+      "url": "User-supplied study guide"
+    },
+    {
+      "name": "NYC Business / FDNY Official G-23 Portal (Verified Dec 2026)",
+      "scopeUsed": "Verified exam fees ($25 application / $15 renewal / 3-year cycle), 25-question / 38-minute / 70% format, and latest FDNY booklet structure.",
+      "url": "https://nyc-business.nyc.gov/nycbusiness/description/cof-g23"
+    }
+  ],
+  "differencesNoted": [
+    "Supplied G-23.pdf (Rev. 01/2022) lists 'pages 1-30 and 42-45' on the cover, whereas Part 3 (G-23 Cooking) actually spans pages 43\u201346 (p. 31 completes monthly/annual PFE inspections and p. 46 completes motor-vehicle 20-B:C and Class K deep-fryer rules; p. 42 belongs to Part 2 G-40 tar kettles/traffic marking).",
+    "The latest NYC.gov shared LPG/CNG study booklet updates Fire Code citations to the 2022 NYC Fire Code (e.g., CNG moved from FC Section 3508 to FC Section 5811), shifts Part 3 to page 46, and adds Part 8 (Case Studies) and Part 9 (Lithium-Ion Battery Safety) as general reading. Review Parts 8\u20139 briefly on nyc.gov before your exam.",
+    "Strictly excluded unrelated COF-only chapters (G-22 forklifts-only procedures, G-24 indoor emergency repairs-only, G-34 hot air balloons, G-36 manhole operations, G-40 tar kettles/asphalt melters, and G-44 construction-site 2,500/5,000 lb storage)."
+  ]
+}
