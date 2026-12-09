@@ -150,11 +150,15 @@ Report bugs, mobile layout issues or question corrections in [GitHub Issues](htt
 
 ## Developer
 
-**Shahariar Fahim** — software developer focused on practical web applications and educational tools.
+**Shahariar Fahim — SFahim Dev Studio**
+
+Computer Systems Technology student and aspiring full-stack developer building practical web applications, interactive learning platforms and accessible educational tools. G-23 Exam Master was inspired by a personal certification preparation journey.
 
 - [GitHub — FahimX](https://github.com/FahimX)
 - [GitHub — ShahariarFahimDev](https://github.com/shahariarfahimdev)
+- [LinkedIn — Shahariar Fahim](https://www.linkedin.com/in/shahariarfahimdev/)
+- [Live project](https://fahimx.github.io/G23-Exam-Master/)
 
 ---
 
-Independent study software · Built for accessible, self-paced G-23 exam preparation.
+**SFahim Dev Studio** · Independent study software · Built for accessible, self-paced G-23 exam preparation.
